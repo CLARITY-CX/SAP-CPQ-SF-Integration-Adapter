@@ -30,7 +30,7 @@ class CL_CustomObjectLineItemModules(CL_SalesforceIntegrationModules, CL_CustomO
             recordIds = self.get_custom_object_item_record_ids(headers, lookUps, mapping["ObjectType"])
 
             # do not update line items from opportunity whenever flag is set to false
-            if not CL_GeneralIntegrationSettings.UPDATE_CUSTOM_OBJECT:
+            if not CL_GeneralIntegrationSettings.UPDATE_CUSTOM_ITEM_OBJECT:
                 # Delete all Salesforce records id
                 if recordIds:
                     if recordIds["totalSize"] > 0:
